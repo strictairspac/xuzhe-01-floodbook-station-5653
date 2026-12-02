@@ -12,6 +12,10 @@
 .plot-row output { font: 600 12px var(--code); }
 .track { height: 16px; background: color-mix(in oklch,var(--line),var(--panel) 55%); position: relative; overflow: hidden; }
 .track-fill { position: absolute; inset-block: 3px; background: var(--accent); height: auto; }
+.track-band { position: absolute; inset-block: 1px; background: color-mix(in oklch, var(--warn), transparent 55%); border: 1px solid var(--warn); }
+.plot-row.is-band output small { color: var(--warn); }
+.band-value { color: var(--warn); font-weight: 600; }
+.range-hint { font-size: 12px; color: var(--muted); background: var(--panel-strong); padding: 9px 11px; margin: 0; }
 .track-limit { position: absolute; inset-block: 0; width: 2px; background: var(--warn); }
 .plot[data-variant=range] .track-fill { inset-block: 6px; }
 .plot[data-variant=range] .track-fill::after { content: ''; position: absolute; width: 8px; height: 8px; background: var(--accent); right: -4px; top: -2px; border-radius: 50%; }
